@@ -3,7 +3,7 @@
 // Put your own photos in the images folder and update filenames.
 // ============================================================
 const girlfriend = {
-  name: "T.Dina Dayana",
+  name: "T.Dayana",
   nickname: "Sayang",
   loveMessage: `I just want you to know how much you mean to me.
 Thank you for being you, for making me smile, and for bringing so much happiness into my life.
