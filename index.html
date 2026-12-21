@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff3f6">
+  <title>For My Sayang ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">for my sayang <span>♡</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#memories">Memories</a>
+      <a href="#letter">My letter</a>
+      <a href="#reasons">Reasons</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE PLACE MADE JUST FOR YOU</p>
+        <h1>For you,<br><em id="heroName">Dina Dayana</em><span class="pink"> ♡</span></h1>
+        <p class="hero-text">Out of all the people in this world, I'm so happy that I get to know you, laugh with you, and make memories with you.</p>
+        <a class="button" href="#letter">A little message for you <span>↘</span></a>
+        <p class="tiny-note">Made with love, just for you.</p>
+      </div>
+      <div class="hero-art">
+        <div class="sun-glow"></div>
+        <div class="hero-photo"><img src="images/cover.jpg" alt="A favourite photo of us" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder')"><span class="photo-hint">Add your favourite photo<br>as images/cover.jpg</span></div>
+        <div class="sticker sticker-one">my favourite<br>person ♡</div>
+        <div class="sticker sticker-two">always<br>you</div>
+      </div>
+      <a class="scroll-cue" href="#memories">SCROLL A LITTLE <span>↓</span></a>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2>Our little <em>memories</em></h2>
+        <p>Some moments are too lovely to leave in the camera roll.</p>
+      </div>
+      <div class="memory-grid" id="memoryGrid">
+        <!-- Photo cards are created from the memories array in script.js. -->
+      </div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-wrap">
+        <p class="eyebrow">SOMETHING FROM MY HEART</p>
+        <h2>A letter for <em>you</em></h2>
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the love letter">
+          <div class="envelope-back"></div>
+          <div class="letter-paper">
+            <p class="letter-label">To my favourite girl,</p>
+            <p id="letterPreview">I just wanted to remind you how special you are to me...</p>
+            <span class="letter-sign">with love, always ♡</span>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <span class="envelope-heart">♥</span>
+        </div>
+        <p class="tap-note">Tap the envelope to open your letter</p>
+        <div class="full-letter hidden" id="fullLetter">
+          <p class="letter-label">My sayang,</p>
+          <p id="fullLetterText"></p>
+          <p class="letter-sign">Yours, always ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reasons-section" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW OF A MILLION</p>
+        <h2>Reasons I love <em>you</em></h2>
+        <p>It's the big things, but especially all the little things.</p>
+      </div>
+      <div class="reasons-grid" id="reasonsGrid"></div>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-heart">♡</div>
+      <p class="eyebrow">AND ONE LAST THING...</p>
+      <h2>It's still going to be <em>you.</em></h2>
+      <p>In every little moment, in every version of tomorrow.</p>
+      <button class="button" id="surpriseButton">Click for a little surprise ✨</button>
+      <p class="surprise-message hidden" id="surpriseMessage">If I had to choose all over again, I'd still choose you. Every single time. ❤️</p>
+    </section>
+  </main>
+
+  <footer>Made with a whole lot of love <span>♡</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
